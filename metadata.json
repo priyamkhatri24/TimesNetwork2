@@ -1,0 +1,6 @@
+{
+  "name": "Times Network Healthverse",
+  "description": "Herbalife Presents Times Network Healthverse Summit & Awards — Mapping India's Wellness Journey. Building India's Health First Code in New Delhi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
